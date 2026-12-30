@@ -23,7 +23,7 @@ sources:
     id: https://oeis.org/A400520
     type: web post
     relationship: background
-    note: "The OEIS entry states the conjecture a(n) > 0; the comment is credited to A. Ratushnyak (Nov 2026)."
+    note: "The OEIS entry states the conjecture a(n) > 0; the sequence is credited to Alex Ratushnyak (Nov 2026). The comment carries only the added proof credit to Jamar Johnson."
   - title: "Proof of the OEIS A400520 conjecture a(n) > 0"
     authors:
       - Jamar Johnson
