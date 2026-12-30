@@ -64,9 +64,10 @@ fidelity:
   divergences: "None: the Challenge statement matches the conjecture in the OEIS entry (existence of k >= 1 with n*k or n*k+1 a square and n*k or n*k+1 triangular), using Mathlib's IsSquare and the formula t*(t+1)/2 for triangular numbers."
 
 review:
-  status: "author-verified"
-  reviewers: []
-  notes: "The Lean kernel accepted the proof; #print axioms reports propext, Classical.choice and Quot.sound. No independent human review was performed before submission."
+  status: "agent-reviewed"
+  reviewers:
+    - "Hermes Agent subagent (independent statement check)"
+  notes: "A separate helper compared the Challenge and Solution statements with the OEIS A400520 definition and the formalization metadata and reported PASS (2026-12-30). The Lean kernel accepted the proof; #print axioms reports propext, Classical.choice and Quot.sound. No human review was performed before submission."
 
 alignment:
   namespace: A400520
