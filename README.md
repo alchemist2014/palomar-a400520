@@ -1,5 +1,7 @@
 # OEIS A400520: the conjecture a(n) > 0 holds
 
+Formal verification overview: https://alchemist2014.github.io/verification.html (no manuscript page yet)
+
 A Lean 4 proof of the conjecture in OEIS sequence A400520 (A. Ratushnyak, Nov 2026):
 a(n) is the least multiplier k such that either n*k or n*k+1 is a square, and either
 n*k or n*k+1 is a triangular number; the entry conjectures a(n) > 0.
