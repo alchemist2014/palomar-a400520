@@ -1,0 +1,80 @@
+version: v0.4
+
+project:
+  name: "OEIS A400520: the conjecture a(n) > 0 holds"
+  description: "A Lean 4 proof of the conjecture on OEIS sequence A400520: for every natural number n there is k >= 1 such that n*k or n*k+1 is a square and n*k or n*k+1 is a triangular number, so a(n) > 0. The proof uses the Pell pairs x^2 - 8 r^2 = 1 (so r^2 is triangular) and the invertible step map modulo n, whose orbit of (1, 0) returns to (1, 0), giving n | r for some pair and k = r^2 / n."
+  authors:
+    - Jamar Johnson
+  responsible_maintainers:
+    - Jamar Johnson
+  license: Apache-2.0
+
+classification:
+  arxiv:
+    - math.NT
+  msc2020:
+    - 11D09
+    - 11B39
+
+sources:
+  - title: "OEIS A400520: a(n) is the least multiplier k such that either n*k or n*k+1 is a square, and either n*k or n*k+1 is a triangular number, or -1 if no such k exists"
+    authors:
+      - A. Ratushnyak
+    id: https://oeis.org/A400520
+    type: web post
+    relationship: background
+    note: "The OEIS entry states the conjecture a(n) > 0; the comment is credited to A. Ratushnyak (Nov 2026)."
+  - title: "Proof of the OEIS A400520 conjecture a(n) > 0"
+    authors:
+      - Jamar Johnson
+    type: original-proof
+    relationship: other
+    note: "First presentation of the proof: a Lean 4 formalization (Solution.lean) with the statement in Challenge.lean. The proof was written by Claude Opus 5.5 in Claude Code under the direction of Jamar Johnson, 2026-11-29."
+
+status:
+  scope: "Complete proof of the single theorem A400520.conjecture; the Solution has no sorry."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  main_results:
+    - declaration: "A400520.conjecture"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms:
+        - propext
+        - Classical.choice
+        - Quot.sound
+      comparator_config: "comparator.json"
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      models:
+        - claude-opus-5-5
+      framework: "Claude Code"
+      tool_setup: "Claude Code with Lean 4 and Mathlib; the Lean kernel checked the proof."
+      notes: "The proof and its Lean formalization were produced by Claude Opus 5.5 (claude-opus-5-5) running in Claude Code, directed by Jamar Johnson (GitHub alchemist2014), 2026-11-29."
+  notes: "One automated system wrote the proof; the author directed the work and checked the Lean build."
+
+fidelity:
+  divergences: "None: the Challenge statement matches the conjecture in the OEIS entry (existence of k >= 1 with n*k or n*k+1 a square and n*k or n*k+1 triangular), using Mathlib's IsSquare and the formula t*(t+1)/2 for triangular numbers."
+
+review:
+  status: "author-verified"
+  reviewers: []
+  notes: "The Lean kernel accepted the proof; #print axioms reports propext, Classical.choice and Quot.sound. No independent human review was performed before submission."
+
+alignment:
+  namespace: A400520
+  statements:
+    - source: "OEIS A400520 comment: a(n) > 0"
+      lean: "A400520.conjecture"
+      module: "Solution"
+      status: proved
+      note: "The Challenge states the same proposition with a sorry; the Solution proves it."
+
+acknowledgements: ""
