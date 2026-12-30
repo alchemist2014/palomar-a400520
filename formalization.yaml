@@ -58,7 +58,7 @@ automation:
       framework: "Claude Code"
       tool_setup: "Claude Code with Lean 4 and Mathlib; the Lean kernel checked the proof."
       notes: "The proof and its Lean formalization were produced by Claude Opus 5.5 (claude-opus-5-5) running in Claude Code, directed by Jamar Johnson (GitHub alchemist2014), 2026-11-29."
-  notes: "One automated system wrote the proof; the author directed the work and checked the Lean build."
+  notes: "One automated system wrote the proof; the author directed the work; the Lean build and the axioms were checked by automated tools."
 
 fidelity:
   divergences: "None: the Challenge statement matches the conjecture in the OEIS entry (existence of k >= 1 with n*k or n*k+1 a square and n*k or n*k+1 triangular), using Mathlib's IsSquare and the formula t*(t+1)/2 for triangular numbers."

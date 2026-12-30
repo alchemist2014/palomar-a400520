@@ -29,6 +29,6 @@ lake build Challenge Solution
 
 The proof and its Lean formalization were produced by Claude Opus 5.5 (`claude-opus-5-5`)
 running in Claude Code, directed by Jamar Johnson (GitHub alchemist2014), on 2026-11-29.
-Correctness rests on the Lean kernel check, not on the model.
+The author directed the work; the Lean build and the axioms were checked by automated tools. Correctness rests on the Lean kernel check, not on the model.
 
 License: Apache-2.0.
